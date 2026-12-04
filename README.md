@@ -388,5 +388,3 @@ Se esquecer a senha, utilize o fluxo de recuperação disponível na tela de log
 ![Formulário de recuperação de senha](docs/imagens/recuperacao-senha.png)
 
 ---
-
-O [PDF original](docs/Documentacao-Bike-Facil.pdf) foi preservado para consulta. As imagens deste README foram extraídas do próprio documento, sem substituir o manual anterior existente no repositório.
