@@ -4,13 +4,7 @@ O **Bike Fácil** é um sistema desenvolvido como Projeto Integrador do curso de
 
 ## Documentação
 
-Este README apresenta o manual do usuário em Markdown, com texto e capturas extraídos da documentação fornecida pelo projeto.
-
-- [Consultar ou baixar o manual original em PDF](docs/Documentacao-Bike-Facil.pdf).
-- As imagens estão versionadas em [`docs/imagens/`](docs/imagens/).
-- **Última revisão indicada no PDF de origem:** junho de 2026.
-
-> As telas e regras descritas a seguir correspondem ao manual de origem. A conversão para Markdown organiza o conteúdo para consulta no repositório e não representa uma nova validação funcional do sistema.
+[Consultar PDF original](docs/Documentacao-Bike-Facil.pdf)
 
 ## Autores
 
